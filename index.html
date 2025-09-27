@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-black text-white font-sans">
+    <div
+      class="relative h-screen bg-cover bg-center"
+      style="
+        background-image: url('https://i.pinimg.com/736x/04/7a/d7/047ad76e806644de1d13715af97af9f8.jpg');
+      "
+    >
+      <div class="absolute inset-0 bg-black bg-opacity-85"></div>
+
+      <div
+        class="absolute top-0 left-0 w-full flex items-center justify-between px-8 py-6 z-10"
+      >
+        <h1 class="text-3xl font-bold text-white">STUDIO GHIBLI</h1>
+      </div>
+      <div
+        class="relative z-10 flex flex-col items-center justify-center text-center h-full px-4"
+      >
+        <div
+          class="relative z-10 flex flex-col items-center justify-center text-center h-full px-4"
+        >
+          <div class="flex items-center gap-8 text-2xl">
+            <a
+              href="/index.html"
+              class="bg-white bg-opacity-60 hover:bg-opacity-80 text-black px-8 py-1 rounded font-semibold"
+            >
+              Home
+            </a>
+            <a
+              href="/about.html"
+              class="bg-white bg-opacity-60 hover:bg-opacity-80 text-black px-8 py-1 rounded font-semibold"
+            >
+              About
+            </a>
+            <a
+              href="/movie.html"
+              class="bg-white bg-opacity-60 hover:bg-opacity-80 text-black px-8 py-1 rounded font-semibold"
+            >
+              Movies
+            </a>
+          </div>
+        </div>
+
+        <img
+          src="https://i.pinimg.com/1200x/fa/9d/76/fa9d76b0dbe885d48c0abb58230a2200.jpg"
+          alt=""
+        />
+
+        <h1 class="text-2xl md:text-3xl font-sans font-bold mb-2">
+          Learn more about Studio Ghibli's Movies Top 3 most viewed movie, and
+          more
+        </h1>
+      </div>
+
+      <form class="max-w-md mx-auto p-6 bg-gray rounded shadow-md">
+        <label for="review" class="block text-lg font-medium mb-2">
+          Share your thoughts on the Movies:
+        </label>
+        <textarea
+          id="review"
+          name="review"
+          placeholder="Encode your review here"
+          class="text-black border border-gray-300 rounded px-3 py-2"
+        ></textarea>
+
+        <div class="mb-4">
+          <label for="suggestion" class="block text-lg font-medium mb-2">
+            Request for a Studio Ghibli Movie Information:
+          </label>
+          <textarea
+            id="suggestion"
+            name="suggestion"
+            placeholder="Suggest a movie!"
+            class="text-black border border-gray-300 rounded px-3 py-2"
+          ></textarea>
+        </div>
+
+        <h4 class="text-center text-gray-700 mb-6">
+          Your thoughts are highly appreciated!
+        </h4>
+
+        <div class="text-center">
+          <button
+            type="submit"
+            class="bg-white bg-opacity-60 hover:bg-opacity-80 text-black px-8 py-1 rounded font-semibold"
+          >
+            SUBMIT
+          </button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
