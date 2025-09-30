@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Studio Ghibli</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-black text-white font-sans">
+    <div
+      class="relative min-h-screen bg-cover bg-center bg-[url('https://i.pinimg.com/736x/04/7a/d7/047ad76e806644de1d13715af97af9f8.jpg')]"
+    >
+      <div class="absolute inset-0 bg-black bg-opacity-90"></div>
+
+      <header
+        class="absolute top-0 left-0 w-full flex justify-between items-center px-8 py-6 z-10"
+      >
+        <h1 class="text-3xl font-bold">STUDIO GHIBLI</h1>
+      </header>
+
+      <main
+        class="relative z-10 flex flex-col items-center justify-center text-center px-4 py-24 space-y-8 max-w-4xl mx-auto"
+      >
+        <nav class="flex flex-wrap justify-center gap-6 text-xl">
+          <a
+            href="/index.html"
+            class="bg-white bg-opacity-60 hover:bg-opacity-80 text-black px-6 py-1 rounded font-semibold"
+            >Home</a
+          >
+          <a
+            href="/about.html"
+            class="bg-white bg-opacity-60 hover:bg-opacity-80 text-black px-6 py-1 rounded font-semibold"
+            >About</a
+          >
+          <a
+            href="/movie.html"
+            class="bg-white bg-opacity-60 hover:bg-opacity-80 text-black px-6 py-1 rounded font-semibold"
+            >Movies</a
+          >
+          <a
+            href="/form.html"
+            class="bg-white bg-opacity-60 hover:bg-opacity-80 text-black px-6 py-1 rounded font-semibold"
+            >Form</a
+          >
+        </nav>
+
+        <img
+          src="img/logo.jpeg"
+          alt="Studio Ghibli Logo"
+          class="max-w-3xl h-auto mt-4 rounded-lg"
+        />
+
+        <p class="text-xl max-w-2xl mt-4">
+          If you wish to <strong>get to know</strong> a certain Studio Ghibli
+          movie, kindly fill out the form.
+        </p>
+
+        <div
+          class="bg-white bg-opacity-10 p-8 rounded-xl shadow-lg w-full max-w-2xl text-left"
+        >
+          <h2 class="text-3xl font-bold mb-2 text-white">Movie Request Form</h2>
+
+          <div class="text-gray-300 mb-6 space-y-2">
+            <h5 class="text-lg font-semibold">Important reminders:</h5>
+            <ol class="list-decimal list-inside ml-4 text-sm">
+              <li>Only Studio Ghibli Movies are accepted.</li>
+              <li>Request will be fulfilled a day after the Submission</li>
+            </ol>
+            <p class="pt-2">Kindly fill up the necessary information below.</p>
+          </div>
+
+          <form class="space-y-4">
+            <div>
+              <label class="block text-white mb-1" for="name">Name:</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500 text-black"
+              />
+            </div>
+
+            <div>
+              <label class="block text-white mb-1" for="movie-names"
+                >Movie Name/s:</label
+              >
+              <textarea
+                id="movie-names"
+                name="movies"
+                rows="3"
+                class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500 text-black"
+              ></textarea>
+            </div>
+
+            <div>
+              <label class="block text-white mb-1" for="movie-info"
+                >What do you want to know about the movie/s?</label
+              >
+              <textarea
+                id="movie-info"
+                name="info"
+                rows="4"
+                class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500 text-black"
+              ></textarea>
+            </div>
+
+            <button
+              type="submit"
+              class="w-full bg-white-600 hover:bg-green-700 text-white font-semibold rounded-lg px-3 py-2 transition"
+            >
+              Submit Form
+            </button>
+          </form>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
